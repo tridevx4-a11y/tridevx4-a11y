@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="262" viewBox="0 0 1000 262" role="img" aria-labelledby="title">
+<title id="title">Tridev — Data Science</title>
+<style>
+.orbit{transform-origin:828px 131px;animation:turn 28s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.orbit{animation:none}}
+</style>
+<rect width="1000" height="262" fill="#f7f4ec" rx="10"/>
+<g fill="#22231f">
+<text x="53" y="147" font-family="Georgia, 'Times New Roman',serif" font-size="128" letter-spacing="-5">Tridev<tspan fill="#b63c26">.</tspan></text>
+<text x="62" y="205" font-family="monospace" font-size="20" letter-spacing="5">DATA SCIENCE</text>
+</g>
+<g fill="none" stroke="#282924" stroke-width="1.5">
+<circle cx="828" cy="131" r="93"/>
+<circle cx="828" cy="131" r="65" stroke-dasharray="2 6"/>
+<circle cx="828" cy="131" r="36"/>
+<path d="M705 131H951M828 16V246" stroke-opacity=".3"/>
+</g>
+<circle cx="828" cy="131" r="8" fill="#22231f"/>
+<g class="orbit">
+<circle cx="828" cy="38" r="13" fill="#b63c26"/>
+<circle cx="828" cy="196" r="6" fill="#22231f"/>
+<circle cx="864" cy="131" r="5" fill="#f7f4ec" stroke="#22231f" stroke-width="2"/>
+</g></svg>
