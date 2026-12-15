@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="132" viewBox="0 0 1000 132">
+<style>
+text{font:30px Georgia,serif;fill:#fff3d4}.sub{font:19px monospace;fill:#a9c6d9}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow 3s ease-in-out infinite alternate}
+@keyframes grow{to{transform:scaleY(.4)}}.pulse{animation:blink 2s ease-in-out infinite alternate}@keyframes blink{to{opacity:.15}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="132" fill="#091628"/>
+<path d="M330 30V102M661 30V102" stroke="#31465b"/>
+<g stroke="#ffc35e" stroke-width="3" fill="none"><path d="M61 46L40 66 61 86M80 46L101 66 80 86"/><path class="pulse" d="M76 37L65 95"/></g>
+<g stroke-width="3" fill="none"><circle cx="398" cy="66" r="23" stroke="#a3eef6"/><circle cx="424" cy="66" r="23" stroke="#ffc35e"/></g><path class="pulse" fill="#ffe8ae" d="M411 47Q431 66 411 85Q391 66 411 47"/>
+<rect class="bar" style="animation-delay:-0s" x="704" y="69" width="9" height="26" fill="#9fdee8"/><rect class="bar" style="animation-delay:-0.9s" x="718" y="43" width="9" height="52" fill="#ffc35e"/><rect class="bar" style="animation-delay:-1.8s" x="732" y="53" width="9" height="42" fill="#9fdee8"/><rect class="bar" style="animation-delay:-2.7s" x="746" y="36" width="9" height="59" fill="#9fdee8"/>
+<text x="131" y="61">Python</text><text class="sub" x="131" y="91">Scripting</text><text x="461" y="61">SQL</text><text class="sub" x="461" y="91">Table joins</text><text x="791" y="61">pandas</text><text class="sub" x="791" y="91">Data cleaning</text></svg>
