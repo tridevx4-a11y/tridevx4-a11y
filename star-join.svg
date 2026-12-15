@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="248" viewBox="0 0 1000 248">
+<style>
+text{font-family:monospace;font-size:29px;fill:#fff3d4}.label{fill:#9bb7ca;font-size:20px;letter-spacing:3px}
+.flow{stroke-dasharray:12 230;animation:trace 4s linear infinite}
+@keyframes trace{from{stroke-dashoffset:242}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+<rect width="1000" height="248" fill="#091628"/>
+<g stroke="#294058"><path d="M48 57H952"/></g>
+<text class="label" x="54" y="40">STARS</text><text class="label" x="440" y="40">SIGHTINGS</text><text class="label" x="760" y="40">JOIN RESULT</text>
+<g fill="none" stroke-width="2">
+<g stroke="#ffbf53"><path d="M200 122C315 122 295 95 414 95" opacity=".32"/><path class="flow" pathLength="230" d="M200 122C315 122 295 95 414 95" stroke-width="4" style="animation-delay:0s"/></g><g stroke="#ffbf53"><path d="M588 95H730" opacity=".32"/><path class="flow" pathLength="230" d="M588 95H730" stroke-width="4" style="animation-delay:1.6s"/></g><g stroke="#ffbf53"><path d="M200 122C315 122 295 148 414 148" opacity=".32"/><path class="flow" pathLength="230" d="M200 122C315 122 295 148 414 148" stroke-width="4" style="animation-delay:0.75s"/></g><g stroke="#ffbf53"><path d="M588 148H730" opacity=".32"/><path class="flow" pathLength="230" d="M588 148H730" stroke-width="4" style="animation-delay:2.35s"/></g><g stroke="#92edf8"><path d="M200 201H414" opacity=".32"/><path class="flow" pathLength="230" d="M200 201H414" stroke-width="4" style="animation-delay:1.5s"/></g><g stroke="#92edf8"><path d="M588 201H730" opacity=".32"/><path class="flow" pathLength="230" d="M588 201H730" stroke-width="4" style="animation-delay:3.1s"/></g>
+</g>
+<g fill="#ffc159"><circle cx="58" cy="122" r="7"/><circle cx="449" cy="95" r="7"/><circle cx="449" cy="148" r="7"/></g>
+<g fill="#92edf8"><circle cx="58" cy="201" r="7"/><circle cx="449" cy="201" r="7"/></g>
+<text x="80" y="131">Vega</text><text x="80" y="210">Sirius</text>
+<text x="477" y="104">Mon</text><text x="753" y="104">Vega</text><text x="893" y="104">Mon</text><text x="477" y="157">Tue</text><text x="753" y="157">Vega</text><text x="893" y="157">Tue</text><text x="477" y="210">Tue</text><text x="753" y="210">Sirius</text><text x="893" y="210">Tue</text></svg>
