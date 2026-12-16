@@ -2,6 +2,12 @@
 
 I’m Tridev, a data science undergraduate in India. I’m looking for a **remote data analyst or data science internship**. I like starting with a small question I can test in a few lines of code.
 
+### [RetailIQ · Seven data projects](https://github.com/tridevx4-a11y/retailiq)
+
+Why did sales rise **40%** while gross profit fell **25%**? This AI-assisted practice portfolio follows 20,561 simulated orders from raw data to a dashboard, a churn model and a stock forecast.
+
+[Explore the dashboard](https://github.com/tridevx4-a11y/retailiq/tree/main/02-dashboard) · [Check the SQL](https://github.com/tridevx4-a11y/retailiq/blob/main/01-sales/margins.sql) · [Try the assistant](https://github.com/tridevx4-a11y/retailiq/tree/main/07-assistant)
+
 ### What I’m practicing
 
 ![Python for scripting, SQL for joining tables, and pandas for cleaning data](./toolkit.svg)
